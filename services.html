@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Tanweel Oman's main taxi service and secondary delivery service.">
+  <title>Tanweel Oman | Our Services</title>
+  <!-- Shared stylesheet for the Modern Teal site theme and responsive layout. -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Load the shared script after the document has been parsed. -->
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="Tanweel Oman home">Tanweel Oman</a>
+
+    <!-- Shared page navigation. -->
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="site-nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Our Services</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-heading">
+      <p class="page-heading__eyebrow">What we offer</p>
+      <h1>Our Services</h1>
+      <p>Discover Tanweel's main service and its secondary service.</p>
+    </header>
+
+    <!-- The main service is featured first and receives the stronger visual emphasis. -->
+    <section class="service-detail service-detail--primary" id="taxi" aria-labelledby="taxi-title">
+      <figure class="service-image">
+        <div class="service-image__placeholder" aria-hidden="true">Taxi image placeholder</div>
+        <figcaption>Taxi service</figcaption>
+      </figure>
+
+      <div class="service-detail__content">
+        <p class="service-detail__label">Main service</p>
+        <h2 id="taxi-title">Taxi</h2>
+        <p>
+          Taxi is Tanweel's main service. Contact us to ask about this service.
+        </p>
+        <a class="button button--primary" href="contact.html">Contact Us About Taxi</a>
+      </div>
+    </section>
+
+    <!-- Delivery is presented separately as a secondary service. -->
+    <section class="service-detail service-detail--secondary" id="delivery" aria-labelledby="delivery-title">
+      <figure class="service-image">
+        <div class="service-image__placeholder" aria-hidden="true">Delivery image placeholder</div>
+        <figcaption>Delivery service</figcaption>
+      </figure>
+
+      <div class="service-detail__content">
+        <p class="service-detail__label">Secondary service</p>
+        <h2 id="delivery-title">Delivery</h2>
+        <p>
+          Delivery is available as a secondary Tanweel service. Contact us to
+          ask about it.
+        </p>
+        <a class="button button--secondary" href="contact.html">Contact Us About Delivery</a>
+      </div>
+    </section>
+
+    <section class="next-step" aria-labelledby="next-step-title">
+      <h2 id="next-step-title">Want to know more?</h2>
+      <p>Visit the How It Works page for more information.</p>
+      <a class="button button--secondary" href="how-it-works.html">How It Works</a>
+    </section>
+  </main>
+
+  <!-- Footer repeats the page links for convenient navigation. -->
+  <footer class="site-footer">
+    <p>&copy; Tanweel Oman</p>
+    <nav aria-label="Footer navigation">
+      <ul class="footer-nav__list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Our Services</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

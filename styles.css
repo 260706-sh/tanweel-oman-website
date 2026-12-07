@@ -1,0 +1,676 @@
+/* Tanweel's shared Modern Teal palette and base styles. */
+:root {
+  color-scheme: light;
+  --color-dark-teal: #123C3A;
+  --color-teal: #187C75;
+  --color-light-teal: #65B8A7;
+  --color-soft-grey: #F3F5F2;
+  --color-white: #FFFFFF;
+  --color-text-muted: #46605D;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-soft-grey);
+  color: var(--color-dark-teal);
+  font-family: "Poppins", "Avenir Next", "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--color-teal);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--color-dark-teal);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-light-teal);
+  outline-offset: 3px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+main {
+  width: min(1160px, calc(100% - 3rem));
+  flex: 1;
+  align-self: center;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin-block-start: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-dark-teal);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+}
+
+/* Shared header and navigation. */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  padding: 1.1rem clamp(1.25rem, 5vw, 6.5rem);
+  background: var(--color-dark-teal);
+  color: var(--color-white);
+}
+
+.site-brand {
+  flex: 0 0 auto;
+  color: var(--color-white);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.site-brand:hover {
+  color: var(--color-light-teal);
+}
+
+.site-nav__list,
+.footer-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__list a,
+.footer-nav__list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 0.65rem;
+  color: var(--color-white);
+  font-size: 0.93rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav__list a:hover,
+.footer-nav__list a:hover {
+  background: rgba(101, 184, 167, 0.16);
+  color: var(--color-light-teal);
+}
+
+.site-nav__list a[aria-current="page"] {
+  background: var(--color-light-teal);
+  color: var(--color-dark-teal);
+  font-weight: 700;
+}
+
+.site-nav__list a:focus-visible,
+.footer-nav__list a:focus-visible,
+.site-brand:focus-visible {
+  outline-color: var(--color-light-teal);
+}
+
+/* Home page hero. */
+.hero {
+  display: grid;
+  min-height: 390px;
+  align-items: center;
+  margin-block-end: clamp(3.5rem, 7vw, 5.5rem);
+  padding: clamp(2.25rem, 6vw, 5.5rem);
+  border-radius: 2rem;
+  background: linear-gradient(120deg, var(--color-dark-teal), var(--color-teal));
+  color: var(--color-white);
+}
+
+.hero__content {
+  max-width: 690px;
+}
+
+.hero__eyebrow,
+.section-heading__eyebrow,
+.page-heading__eyebrow {
+  margin-block-end: 0.65rem;
+  color: var(--color-teal);
+  font-size: 0.83rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero__eyebrow {
+  color: var(--color-light-teal);
+}
+
+.hero h1 {
+  max-width: 12ch;
+  margin-block-end: 1.1rem;
+  color: var(--color-white);
+}
+
+.hero__content > p:not(.hero__eyebrow) {
+  max-width: 55ch;
+  margin-block-end: 1.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(1.05rem, 1.7vw, 1.2rem);
+}
+
+/* Shared page and section headings. */
+.page-heading,
+.section-heading {
+  max-width: 760px;
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+  text-align: center;
+}
+
+.page-heading h1,
+.section-heading h2 {
+  margin-block-end: 0.8rem;
+}
+
+.page-heading > p:last-child,
+.section-heading > p:last-child {
+  margin-block-end: 0;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+}
+
+/* Service cards: the main Taxi service is intentionally more prominent. */
+.services-preview {
+  margin-block-end: clamp(3.5rem, 7vw, 5.5rem);
+}
+
+.service-card,
+.service-detail,
+.step-card,
+.contact-details,
+.contact-form-section {
+  border: 1px solid rgba(18, 60, 58, 0.1);
+  background: var(--color-white);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 250px;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: 1.25rem;
+}
+
+.service-card--primary {
+  min-height: 280px;
+  border-color: var(--color-dark-teal);
+  background: var(--color-dark-teal);
+  color: var(--color-white);
+}
+
+.service-card h3 {
+  margin-block-end: 0.8rem;
+}
+
+.service-card--primary h3 {
+  color: var(--color-white);
+  font-size: clamp(1.6rem, 2.7vw, 2rem);
+}
+
+.service-card__label,
+.service-detail__label {
+  margin-block-end: 0.8rem;
+  color: var(--color-teal);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.service-card--primary .service-card__label {
+  color: var(--color-light-teal);
+}
+
+.service-card > p:not(.service-card__label) {
+  color: var(--color-text-muted);
+}
+
+.service-card--primary > p:not(.service-card__label) {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.service-card > a {
+  margin-block-start: auto;
+  font-weight: 700;
+}
+
+.service-card--primary > a {
+  color: var(--color-light-teal);
+}
+
+.service-card--primary > a:hover {
+  color: var(--color-white);
+}
+
+/* Detailed service sections and their future image slots. */
+.service-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  margin-block-end: 1.75rem;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border-radius: 1.5rem;
+}
+
+.service-detail--primary {
+  border-inline-start: 0.5rem solid var(--color-teal);
+}
+
+.service-detail--secondary {
+  background: var(--color-soft-grey);
+}
+
+.service-image {
+  min-width: 0;
+  margin: 0;
+}
+
+.service-image__placeholder {
+  display: grid;
+  min-height: 250px;
+  aspect-ratio: 4 / 3;
+  place-items: center;
+  padding: 1rem;
+  border: 1px dashed var(--color-teal);
+  border-radius: 1.1rem;
+  background: var(--color-soft-grey);
+  color: var(--color-dark-teal);
+  font-weight: 600;
+  text-align: center;
+}
+
+.service-image figcaption {
+  margin-block-start: 0.65rem;
+  color: var(--color-text-muted);
+  font-size: 0.87rem;
+  text-align: center;
+}
+
+.service-detail__content h2 {
+  margin-block-end: 0.9rem;
+}
+
+.service-detail__content > p:not(.service-detail__label) {
+  max-width: 58ch;
+  margin-block-end: 1.4rem;
+  color: var(--color-text-muted);
+}
+
+/* Numbered steps use a responsive grid that stacks on narrow screens. */
+.how-it-works {
+  margin-block-end: clamp(3rem, 6vw, 4.5rem);
+}
+
+.steps-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-card {
+  min-height: 210px;
+  padding: clamp(1.35rem, 2.5vw, 2rem);
+  border-radius: 1.25rem;
+}
+
+.step-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-block-end: 1rem;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+}
+
+.step-card__number {
+  display: inline-grid;
+  width: 2.75rem;
+  min-width: 2.75rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-light-teal);
+  color: var(--color-dark-teal);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.step-card p {
+  margin-block-end: 0;
+  color: var(--color-text-muted);
+}
+
+/* Shared call-to-action panel and buttons. */
+.next-step {
+  margin-block: 3rem 0;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  border-radius: 1.5rem;
+  background: var(--color-light-teal);
+  text-align: center;
+}
+
+.next-step h2 {
+  margin-block-end: 0.7rem;
+}
+
+.next-step p {
+  margin-block-end: 1.25rem;
+  color: var(--color-dark-teal);
+}
+
+.button {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button--primary {
+  background: var(--color-teal);
+  color: var(--color-white);
+}
+
+.button--primary:hover {
+  background: var(--color-dark-teal);
+  color: var(--color-white);
+}
+
+.button--secondary {
+  border-color: var(--color-dark-teal);
+  background: transparent;
+  color: var(--color-dark-teal);
+}
+
+.button--secondary:hover {
+  background: var(--color-dark-teal);
+  color: var(--color-white);
+}
+
+/* Contact details and form share a clear two-column desktop layout. */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.35fr);
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.contact-details,
+.contact-form-section {
+  min-width: 0;
+  padding: clamp(1.35rem, 3vw, 2.25rem);
+  border-radius: 1.25rem;
+}
+
+.contact-details h2,
+.contact-form-section h2 {
+  margin-block-end: 1.25rem;
+  font-size: clamp(1.45rem, 2.5vw, 1.8rem);
+}
+
+.contact-details__list {
+  margin: 0;
+  font-style: normal;
+}
+
+.contact-details__list p {
+  margin-block-end: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-details__list p:last-child {
+  margin-block-end: 0;
+}
+
+.contact-placeholder {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.contact-form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form-field label {
+  color: var(--color-dark-teal);
+  font-weight: 650;
+}
+
+.field-note {
+  color: var(--color-text-muted);
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba(18, 60, 58, 0.35);
+  border-radius: 0.65rem;
+  background: var(--color-white);
+  color: var(--color-dark-teal);
+}
+
+.form-field textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  border-color: var(--color-teal);
+  outline-color: var(--color-teal);
+}
+
+.privacy-notice {
+  margin-block: 0;
+  padding: 0.9rem 1rem;
+  border-inline-start: 0.25rem solid var(--color-teal);
+  border-radius: 0.4rem;
+  background: var(--color-soft-grey);
+  color: var(--color-dark-teal);
+  font-size: 0.92rem;
+}
+
+.form-confirmation {
+  margin-block: 0;
+  padding: 0.9rem 1rem;
+  border-radius: 0.6rem;
+  background: var(--color-light-teal);
+  color: var(--color-dark-teal);
+  font-weight: 600;
+}
+
+/* Shared footer. */
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 1.5rem clamp(1.25rem, 5vw, 6.5rem);
+  background: var(--color-dark-teal);
+  color: var(--color-white);
+}
+
+.site-footer > p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.footer-nav__list {
+  justify-content: flex-end;
+}
+
+/* Tablet layouts, including the requested 768px viewport. */
+@media (max-width: 900px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .site-nav {
+    flex-basis: 100%;
+  }
+
+  .site-nav__list {
+    justify-content: center;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobile layouts, including the requested 414px viewport. */
+@media (max-width: 640px) {
+  main {
+    width: min(100% - 2rem, 1160px);
+    padding-block: 2rem 3rem;
+  }
+
+  .site-header {
+    align-items: stretch;
+    padding: 1rem;
+  }
+
+  .site-brand {
+    text-align: center;
+  }
+
+  .site-nav__list,
+  .footer-nav__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  .site-nav__list a,
+  .footer-nav__list a {
+    width: 100%;
+    justify-content: center;
+    padding-inline: 0.45rem;
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 350px;
+    margin-block-end: 3.5rem;
+    padding: 2rem 1.5rem;
+    border-radius: 1.4rem;
+  }
+
+  .hero h1 {
+    max-width: 10ch;
+  }
+
+  .service-grid,
+  .service-detail,
+  .steps-list,
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-card,
+  .service-card--primary {
+    min-height: 0;
+  }
+
+  .service-detail {
+    gap: 1.25rem;
+  }
+
+  .service-image__placeholder {
+    min-height: 190px;
+  }
+
+  .step-card {
+    min-height: 0;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.25rem 1rem;
+    text-align: center;
+  }
+
+  .footer-nav__list {
+    justify-content: stretch;
+  }
+}
