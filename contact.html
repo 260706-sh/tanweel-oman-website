@@ -5,16 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Contact Tanweel Oman with an enquiry about its services.">
   <title>Tanweel Oman | Contact Us</title>
-  <!-- Shared stylesheet for the Modern Teal site theme and responsive layout. -->
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="styles.css">
   <!-- Load the shared script after the document has been parsed. -->
-  <script src="js/script.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="site-brand" href="index.html" aria-label="Tanweel Oman home">Tanweel Oman</a>
 
-    <!-- Shared page navigation. -->
     <nav class="site-nav" aria-label="Main navigation">
       <ul class="site-nav__list">
         <li><a href="index.html">Home</a></li>
@@ -46,7 +44,7 @@
       <section class="contact-form-section" aria-labelledby="contact-form-title">
         <h2 id="contact-form-title">Send an Enquiry</h2>
         <!-- The shared script can use this form and status area for a client-side confirmation. -->
-        <form class="contact-form" id="contact-form" method="post">
+        <form class="contact-form" id="contact-form">
           <div class="form-field">
             <label for="full-name">Full Name</label>
             <input
@@ -100,7 +98,9 @@
           </div>
 
           <p class="privacy-notice">
-            The information you submit will be used to respond to your enquiry.
+            This form is a front-end demonstration. Submitting it only displays
+            a confirmation and clears the fields; your information is not sent
+            or stored.
           </p>
 
           <button class="button button--primary" type="submit">Submit</button>
@@ -110,7 +110,6 @@
     </div>
   </main>
 
-  <!-- Footer repeats the page links for convenient navigation. -->
   <footer class="site-footer">
     <p>&copy; Tanweel Oman</p>
     <nav aria-label="Footer navigation">
@@ -119,6 +118,7 @@
         <li><a href="services.html">Our Services</a></li>
         <li><a href="how-it-works.html">How It Works</a></li>
         <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+        <li><a href="https://www.gov.om/">Official Oman Government Portal</a></li>
       </ul>
     </nav>
   </footer>
